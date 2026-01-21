@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+}
+
+#moviesCards .card{
+    height: 450px;
+    overflow: hidden;
+}
+
+.cardMovie{
+   height : 450px;
+   overflow: hidden;
+   position: relative;
+}
+
+.cardMovie img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.titleInfo{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: #000;
+    width: 100%;
+    padding: 5px;
+    color: #fff;
+}
+
+.overView{
+    position: absolute;
+    top: 30%;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background-color: #fff;
+    padding: 20px;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: all .4s ease-in-out;
+}
+
+.cardMovie:is(:hover, :focus, :active) .overView{
+    transform: translateY(0%);
+    opacity: 1;
+}
+
+.titleInfo h2{
+    height: 40px;
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
